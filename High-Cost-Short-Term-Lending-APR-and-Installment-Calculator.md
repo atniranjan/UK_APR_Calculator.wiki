@@ -1,6 +1,7 @@
-**Welcome to the UK_APR_Calculator wiki!**
+# **Welcome to the UK_APR_Calculator wiki!**
 Contact me for any queries at my email address: atniranjan@gmail.com with subject line "UK APR Calculator".
 
+## **Installment Calculation Logic:**
 This application can be used for the High-Cost Short-Term Credit (HCSTC) market, including payday loans, in the UK for calculating monthly installment amount and APR. You have to give the input data for the following:
 1) Loan Amount
 2) Interest Rate
