@@ -21,5 +21,5 @@ For calculating the EMI, what I am doing is, make sure that the principal amount
 ## **APR Calculation Logic:**
 We assume the APR this time and calculate present value for each period. The number of days is cumulative number for each period. You loop until you get Loan Amount - Total Present Value = 0. If it is not zero, you adjust the APR and loop again.
 
-I believe I made it simple enough for you. There are so many complex calculations available, but if we turn the table and look this algebra equation the other way, it is simple.
+I believe I made it simple enough for you. There are so many complex calculations available in FCA website, but if we  look at this algebra equation the other way around, it is simple. Use the computation power of computer and get it done.
 
